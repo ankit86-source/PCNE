@@ -13,6 +13,6 @@ for ip_add in routers:
     int_brief=ssh_conn.send_command('show ip int bri')
     print(int_brief)
     myfile=open(r'/home/expert/Desktop/CI-CD.py/output.txt','a')
-    myfile.write("The below output is fetched from device " + ip_add)
+    myfile.write("The below output is fetched from device")
     myfile.write("\n\n" + int_brief + "\n\n")
     myfile.close()
