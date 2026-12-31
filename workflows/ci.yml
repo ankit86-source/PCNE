@@ -1,0 +1,21 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  run-script:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      
+       
+      - name: Run Loopback Configuration
+        working-directory: /home/expert/Desktop/CI-CD.py
+        run: python3 /home/expert/Desktop/CI-CD.py/ci-cd_interface.py
